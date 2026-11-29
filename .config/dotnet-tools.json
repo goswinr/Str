@@ -3,18 +3,18 @@
   "isRoot": true,
   "tools": {
     "fable": {
-      "version": "5.27.0",
+      "version": "5.28.0",
       "commands": [
         "fable"
       ],
       "rollForward": true
     },
     "fsdocs-tool": {
-      "version": "22.1.0",
+      "version": "22.2.0",
       "commands": [
         "fsdocs"
       ],
-      "rollForward": false
+      "rollForward": true
     }
   }
 }
